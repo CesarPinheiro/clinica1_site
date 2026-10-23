@@ -204,6 +204,15 @@ no Google Sites.
 
 1. Ativar DNSSEC na Cloudflare e cadastrar o novo DS no Registro.br (48 h depois, com a
    delegação estável).
+   **Metade feita em 22/10/2026 ~22h50:** DNSSEC ligado na Cloudflare (DNS → Settings →
+   Enable DNSSEC; a zona assina e publica os DNSKEY 257/256). O painel fica "pending" até o
+   DS chegar ao Registro.br, e sem o DS ninguém valida, então nada quebra. **Falta**: no
+   Registro.br, cadastrar `clinica1.com.br. 3600 IN DS 2371 13 2
+   0F4468C8FACAE78E4B1A4D161CA4710BCFFB2A031E88243232DC526F1F4073C6` (key tag 2371,
+   algoritmo 13, digest SHA-256), e conferir com `dig +short DS clinica1.com.br @a.dns.br`.
+   Nesse dia o `check_zona.py` acusou 4 diferenças, e nenhuma veio do DNSSEC: `ia2` e `s2`
+   estão **proxied** (nuvem laranja, IPs 104.21/172.67) desde ~21/10, o que contraria a D2 e
+   impede o ssh do ia2 pelo nome.
 2. Search Console: confirmar propriedade (o TXT veio junto) e enviar o `sitemap.xml`.
 3. Google Sites: remover o domínio personalizado, **manter o site despublicado 30 dias**
    (fonte do conteúdo se faltar algo).
