@@ -213,6 +213,10 @@ no Google Sites.
    Nesse dia o `check_zona.py` acusou 4 diferenças, e nenhuma veio do DNSSEC: `ia2` e `s2`
    estão **proxied** (nuvem laranja, IPs 104.21/172.67) desde ~21/10, o que contraria a D2 e
    impede o ssh do ia2 pelo nome.
+   **Concluído em 25/10/2026 ~21h55:** DS cadastrado no Registro.br (*Alterar servidores DNS*
+   → *+ DNSSEC*: o formulário só pede keytag e digest). Em ~1 min o `a.dns.br` já devolvia o
+   DS, e o `1.1.1.1` responde com a flag `ad` (validado). O `s2` laranja aponta para a VM de
+   Campinas (200.141.27.103), não para o s2 antigo que vence em 29/10.
 2. Search Console: confirmar propriedade (o TXT veio junto) e enviar o `sitemap.xml`.
 3. Google Sites: remover o domínio personalizado, **manter o site despublicado 30 dias**
    (fonte do conteúdo se faltar algo).
