@@ -48,13 +48,13 @@ python3 -m unittest discover -s tests -t .              # sobre o public/
 - Privacidade sem placeholder, com o controlador, o contato e a Lei 13.787.
 - Um único `<script>` (o do tema dia/noite, com `localStorage`), sem pedidos nem cookies.
 - Nenhum hex/rgb fora dos blocos `:root` do CSS; nenhum emoji (ícone é SVG).
-- WhatsApp só com os dois números certos; nada em inglês herdado do Hugo ("Page not found").
+- WhatsApp só com os dois números certos, e o comercial **só em `/contato/`** com o aviso a pacientes; nada em inglês herdado do Hugo ("Page not found").
 
 ## Dois números de WhatsApp, dois papéis
 
 | Parâmetro | Número | Papel |
 |---|---|---|
-| `whatsapp_comercial` | +55 (31) 99787-1392 | gente: "Fale conosco", contato |
+| `whatsapp_comercial` | +55 (31) 99787-1392 | gente: **só** na página `/contato/`, com o aviso de que não atende paciente; "Fale conosco" e rodapé levam a `/contato/` |
 | `whatsapp_demo` | 553190895376 | o **atendente virtual por IA** em operação — botão "Teste fazendo um agendamento por IA" |
 
 ## Política de privacidade

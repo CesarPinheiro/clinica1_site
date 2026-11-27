@@ -1,10 +1,14 @@
-{{/* Os dados vêm de hugo.toml [params]: um número ou e-mail trocado muda num lugar só. */}}
+{{/* Os dados vêm de hugo.toml [params]: um número ou e-mail trocado muda num lugar só.
+     Este é o ÚNICO lugar do site com o WhatsApp comercial, e ele vem com o aviso: paciente
+     que recebia confirmação achava o número no rodapé e escrevia como se fosse a clínica. */}}
 {{ $p := .Site.Params }}
 <div class="cards">
 <div class="card">
   <span class="card-ic">{{ partial "icon.html" "chat" }}</span>
   <h3>WhatsApp</h3>
   <p><a href="https://wa.me/{{ $p.whatsapp_comercial }}">{{ $p.whatsapp_comercial_exibe }}</a><br>Somente mensagens.</p>
+  <p>Este número é exclusivo para contatos comerciais referentes ao software médico Clinica1.</p>
+  <p><strong>Não atendemos solicitações referentes a atendimentos clínicos</strong> (agendar, confirmar, cancelar, remarcar, exames). Se você é paciente e tem dúvidas ou pendências, entre em contato diretamente com a clínica que atende você.</p>
 </div>
 <div class="card">
   <span class="card-ic">{{ partial "icon.html" "mail" }}</span>
