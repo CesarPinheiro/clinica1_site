@@ -173,7 +173,7 @@ nav.site > a:hover, .menu > summary:hover { color: var(--accent); }
   .menu-list { position: fixed; left: 12px; right: 12px; top: 60px; min-width: 0; }
 }
 /* Celular estreito: o atendente virtual continua no menu Recursos e no rodapé. */
-@media (max-width: 26rem) {
+@media (max-width: 33rem) {
   nav.site > a[href="/atendente-virtual-por-ia/"] { display: none; }
 }
 

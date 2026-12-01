@@ -18,7 +18,7 @@ ROTAS = [
     "/", "/anamnese-inteligente/", "/atendente-virtual-por-ia/",
     "/prescricao-medica-inteligente/", "/tudo-em-um-so-lugar/", "/clinica-sem-papel/",
     "/agendamento-on-line/", "/faturamento-eficiente/", "/facilidade-de-uso/", "/celular-e-tablet/",
-    "/imagens-e-documentos/", "/estoque-hospitalar/", "/contato/", "/privacidade/",
+    "/imagens-e-documentos/", "/estoque-hospitalar/", "/orcamentos-caixa-e-contas-a-receber/", "/contato/", "/privacidade/",
 ]
 # Os caminhos que o Google indexou e que clientes guardaram: nenhum pode dar 404.
 ANTIGOS = [

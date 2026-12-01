@@ -29,7 +29,7 @@ python3 -m unittest discover -s tests -t .              # sobre o public/
 
 | Caminho | O quê |
 |---|---|
-| `hugo.toml` | título, números de WhatsApp, e-mail, **menu de recursos** (ordem = ordem do site) |
+| `hugo.toml` | título, números de WhatsApp, e-mail, link do **manual** (c1docs), **menu de recursos** (ordem = ordem do site) |
 | `content/*.md` | uma página por arquivo; `url:` fixa o caminho limpo |
 | `content/_index.md` | início (`hero_title`/`hero_line` + seções) |
 | `layouts/` | `baseof` (cabeçalho, rodapé, script do tema), `single`, `index`, `404` |

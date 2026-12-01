@@ -14,6 +14,8 @@ disableKinds = ["taxonomy", "term", "rss"]
   whatsapp_comercial_exibe = "+55 (31) 99787-1392"
   whatsapp_demo = "553190895376"
   email = "contato@clinica1.com.br"
+  # Manual do sistema (c1docs): público, uma página por assunto, sempre na versão em produção.
+  manual = "https://ia.clinica1.com.br/docs/manual/"
 
 # A ordem do menu de recursos é a do site antigo (Google Sites), que é a ordem em que
 # o Clinica1 se apresenta: IA primeiro, gestão depois.
@@ -47,18 +49,22 @@ disableKinds = ["taxonomy", "term", "rss"]
     pageRef = "/faturamento-eficiente"
     weight = 7
   [[menus.recursos]]
+    name = "Orçamentos e contas a receber"
+    pageRef = "/orcamentos-caixa-e-contas-a-receber"
+    weight = 8
+  [[menus.recursos]]
     name = "Facilidade de uso"
     pageRef = "/facilidade-de-uso"
-    weight = 8
+    weight = 9
   [[menus.recursos]]
     name = "Celular e tablet"
     pageRef = "/celular-e-tablet"
-    weight = 9
+    weight = 10
   [[menus.recursos]]
     name = "Imagens e documentos"
     pageRef = "/imagens-e-documentos"
-    weight = 10
+    weight = 11
   [[menus.recursos]]
     name = "Estoque hospitalar"
     pageRef = "/estoque-hospitalar"
-    weight = 11
+    weight = 12
