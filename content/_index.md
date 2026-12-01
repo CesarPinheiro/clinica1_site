@@ -1,8 +1,8 @@
 ---
 title: "Clinica1"
-description: "Sistema de gestão clínica na web: agenda, prontuário, prescrição, faturamento TISS e atendente de IA no WhatsApp."
+description: "Sistema de gestão clínica na web: agenda, prontuário, prescrição, orçamentos com caixa e contas a receber, faturamento TISS e atendente de IA no WhatsApp."
 hero_title: "Seu paciente com a sua total atenção"
-hero_line: "Agenda, prontuário, prescrição, faturamento e atendente virtual por IA no WhatsApp — tudo na web, integrado."
+hero_line: "Agenda, prontuário, prescrição, orçamentos, caixa, faturamento e atendente virtual por IA no WhatsApp — tudo na web, integrado."
 ---
 
 Imagine receber seu paciente de primeira consulta e se dedicar integralmente a ele, sem se preocupar em digitar a anamnese.
@@ -84,6 +84,20 @@ Com o Clinica1, o ciclo de faturamento é rápido e preciso, e o fluxo de caixa 
 
 [Saiba mais sobre o faturamento](/faturamento-eficiente/)
 
+## Orçamentos, caixa e contas a receber
+
+Tratamento particular raramente se paga de uma vez. No Clinica1, o orçamento aprovado vira contas a receber, cada pagamento entra no caixa, e o saldo do paciente está sempre certo.
+
+- Condições de pagamento do jeito do paciente: desconto sobre o total e parcelas por forma — PIX, cartão, dinheiro, transferência —, em quantas datas for preciso.
+- O recebimento é lançado no caixa de quem recebe e abate a parcela mais antiga, seja qual for a forma.
+- Descontos e ajustes com permissão, motivo e teto; devolução e cancelamento com o que fica retido e o que volta ao paciente.
+- Posição e extrato do orçamento em PDF, e todas as parcelas em aberto da clínica num só lugar.
+- Lançamento do caixa nunca se apaga: correção é estorno, e caixa fechado não se mexe.
+- Integrado à agenda: as vendas são lançadas no atendimento, e a entrada no caixa sai direto da cobrança particular.
+- Vários caixas, cada um vinculado a um operador, com comprovantes anexados e relatório do dia.
+
+[Conheça os orçamentos com caixa e contas a receber](/orcamentos-caixa-e-contas-a-receber/)
+
 ## Imagens e documentos
 
 Facilite o acesso a documentos e imagens para um atendimento mais eficiente, reduzindo o tempo de atendimento e agilizando o fluxo de trabalho.
@@ -91,17 +105,6 @@ Facilite o acesso a documentos e imagens para um atendimento mais eficiente, red
 Armazene grandes volumes de documentos e imagens de forma segura e acessível, eliminando o risco de perder documentos físicos.
 
 [Saiba mais sobre imagens e documentos](/imagens-e-documentos/)
-
-## Caixa
-
-O Clinica1 integra a agenda ao caixa.
-
-- As vendas são lançadas na agenda.
-- A partir da agenda abrem-se cobranças, particulares ou por convênio.
-- Quando o atendimento é particular, a entrada no caixa pode ser lançada direto da cobrança, o que simplifica e agiliza o processo.
-- Você pode ter vários caixas, cada um vinculado a um operador.
-- Os comprovantes de recebimento podem ser anexados ao caixa.
-- As saídas, e as entradas não vinculadas à agenda, são lançadas no próprio caixa.
 
 ## Estoque hospitalar
 
@@ -111,7 +114,12 @@ Gerencie com precisão os itens emprestados e consumidos. Monitore os custos de 
 
 [Saiba mais sobre o estoque](/estoque-hospitalar/)
 
-## Contas a pagar e a receber
+## Contas a pagar
 
-- Contas a receber integradas ao faturamento e ao caixa.
-- Contas a pagar integradas ao caixa, com baixa total ou parcial do saldo devedor.
+Contas a pagar integradas ao caixa, com baixa total ou parcial do saldo devedor.
+
+## Manual do sistema
+
+Cada tela do Clinica1 tem o seu passo a passo no manual on-line, com as imagens das telas e uma página por assunto — do agendamento ao orçamento, do caixa ao faturamento. É o mesmo manual que a equipe abre pela Ajuda, dentro do sistema, sempre na versão em uso.
+
+[Abra o manual do sistema]({{< param manual >}})

@@ -61,6 +61,7 @@
           </div>
         </details>
         <a href="/atendente-virtual-por-ia/">Atendente virtual</a>
+        <a href="{{ .Site.Params.manual }}">Manual</a>
         <a href="/contato/">Contato</a>
         <details class="menu theme">
           <summary title="Tema" aria-label="Tema">
@@ -85,7 +86,7 @@
         <p>Sistema de gestão clínica na web.</p>
         <p>
           <a href="mailto:{{ .Site.Params.email }}">{{ partial "icon.html" "mail" }}{{ .Site.Params.email }}</a><br>
-          <a href="https://wa.me/{{ .Site.Params.whatsapp_comercial }}">{{ partial "icon.html" "chat" }}{{ .Site.Params.whatsapp_comercial_exibe }}</a>
+          <a href="/contato/">{{ partial "icon.html" "chat" }}Contato comercial</a>
         </p>
       </div>
       <div>
@@ -97,6 +98,7 @@
       <div>
         <p class="foot-h">Institucional</p>
         <ul>
+          <li><a href="{{ .Site.Params.manual }}">Manual do sistema</a></li>
           <li><a href="/contato/">Contato</a></li>
           <li><a href="/privacidade/">Privacidade</a></li>
         </ul>

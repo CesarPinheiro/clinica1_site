@@ -18,7 +18,7 @@ ROTAS = [
     "/", "/anamnese-inteligente/", "/atendente-virtual-por-ia/",
     "/prescricao-medica-inteligente/", "/tudo-em-um-so-lugar/", "/clinica-sem-papel/",
     "/agendamento-on-line/", "/faturamento-eficiente/", "/facilidade-de-uso/", "/celular-e-tablet/",
-    "/imagens-e-documentos/", "/estoque-hospitalar/", "/contato/", "/privacidade/",
+    "/imagens-e-documentos/", "/estoque-hospitalar/", "/orcamentos-caixa-e-contas-a-receber/", "/contato/", "/privacidade/",
 ]
 # Os caminhos que o Google indexou e que clientes guardaram: nenhum pode dar 404.
 ANTIGOS = [
@@ -157,8 +157,20 @@ class TestSite(unittest.TestCase):
         for pg in paginas():
             for n in re.findall(r"wa\.me/(\d+)", pg.read_text()):
                 self.assertIn(n, (WA_COMERCIAL, WA_DEMO), pg.relative_to(PUBLIC))
-        home = (PUBLIC / "index.html").read_text()
-        self.assertIn(f"wa.me/{WA_COMERCIAL}", home)
+        # O comercial aparece UMA vez no site inteiro, na página de contato, com o aviso:
+        # paciente que recebia confirmação achava o número no rodapé/hero e escrevia a ele
+        # como se fosse a clínica (27/11/2026).
+        com = [
+            pg.relative_to(PUBLIC).as_posix()
+            for pg in paginas()
+            if WA_COMERCIAL in pg.read_text() or "99787-1392" in pg.read_text()
+        ]
+        contato = (PUBLIC / "contato" / "index.html").read_text()
+        self.assertEqual(len(re.findall(rf"wa\.me/{WA_COMERCIAL}", contato)), 1)
+        self.assertEqual(com, ["contato/index.html"])
+        self.assertIn("contatos comerciais", contato)
+        self.assertIn("atendimentos clínicos", contato)
+        self.assertIn("diretamente com a clínica", contato)
         demo = (PUBLIC / "atendente-virtual-por-ia" / "index.html").read_text()
         self.assertIn(f"wa.me/{WA_DEMO}", demo)
 
