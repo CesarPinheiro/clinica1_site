@@ -214,7 +214,8 @@ class TestSite(unittest.TestCase):
             nome = pg.relative_to(PUBLIC)
             self.assertRegex(t, r'<html lang="?pt-BR"?', nome)
             self.assertNotIn("<script", t, nome)
-            self.assertIsNone(re.search(r'\b(?:src|href)="https?://', t), nome)
+            # Link clicável para fora (o sistema, o manual) pode; carregar de fora, não.
+            self.assertIsNone(re.search(r'\bsrc="https?://', t), nome)
             self.assertIsNone(re.search(r'<img\b(?![^>]*src="data:image/)', t), nome)
             self.assertIsNone(emoji.search(t), nome)
             texto = re.sub(r"<[^>]+>", " ", t)

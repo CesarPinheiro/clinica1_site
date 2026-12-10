@@ -112,6 +112,7 @@ img.faixa{ height:auto; width:100%; border-radius:6px; margin:1mm 0; box-shadow:
 <div class="toc"><span class="toctitle">Sumário</span><ul>
 <li><a href="#antes-de-comecar">Antes de começar</a></li>
 <li><a href="#1-entrar-no-sistema">1. Entrar no sistema</a><ul>
+<li><a href="#o-servidor-em-uso-o-circulo-1-2">O servidor em uso (o círculo 1 / 2)</a></li>
 <li><a href="#diga-onde-voce-esta-localizacao">Diga onde você está (localização)</a></li>
 </ul>
 </li>
@@ -164,6 +165,10 @@ botão <strong>Ajuda</strong> que aparece nela, ou o <strong><a href="https://ia
 <td><a href="https://ia2.clinica1.com.br/desktop">ia2.clinica1.com.br/desktop</a> (servidor 2, mesmos dados)</td>
 </tr>
 <tr>
+<td>Emergência: nenhum dos dois abre</td>
+<td><a href="https://www.s4.clinica1.com.br/desktop">www.s4.clinica1.com.br/desktop</a> · <a href="https://www.s5.clinica1.com.br/desktop">www.s5.clinica1.com.br/desktop</a> (outro caminho de internet; veja a seção 1)</td>
+</tr>
+<tr>
 <td>No celular</td>
 <td><a href="https://ia.clinica1.com.br">ia.clinica1.com.br</a></td>
 </tr>
@@ -201,12 +206,78 @@ botão <strong>Ajuda</strong> que aparece nela, ou o <strong><a href="https://ia
    computador compartilhado, <strong>não</strong> marque.</li>
 <li>Clique em <strong>Entrar</strong>. A primeira tela é a <strong>Agenda</strong> do dia.</li>
 </ol>
-<p>O círculo com o número (<strong>1</strong> ou <strong>2</strong>) mostra <strong>qual servidor</strong> está atendendo.
-Verde é normal. Se ficar amarelo ou vermelho, o sistema troca sozinho para o
-outro servidor; você não perde o que estava fazendo.</p>
 <blockquote class="dica">
 <p><strong>Esqueceu a senha?</strong> Fale com o administrador da clínica, que redefine o seu acesso.</p>
 </blockquote>
+<h3 id="o-servidor-em-uso-o-circulo-1-2">O servidor em uso (o círculo 1 / 2)</h3>
+<p>O sistema roda em <strong>dois servidores com os mesmos dados</strong>: <strong>1</strong> (ia) e <strong>2</strong>
+(ia2). O círculo no topo, ao lado do alfinete, mostra qual está atendendo você.
+Ele também aparece na tela de login e no cabeçalho das telas abertas pelo Menu.</p>
+<table>
+<thead>
+<tr>
+<th>O círculo</th>
+<th>Quer dizer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Verde</strong></td>
+<td>tudo normal</td>
+</tr>
+<tr>
+<td><strong>Amarelo</strong></td>
+<td>o servidor está <strong>lento</strong></td>
+</tr>
+<tr>
+<td><strong>Vermelho</strong></td>
+<td>o servidor <strong>não está respondendo</strong></td>
+</tr>
+<tr>
+<td><strong>Anel em volta</strong></td>
+<td>você está no <strong>outro</strong> servidor, não no do endereço que abriu</td>
+</tr>
+<tr>
+<td><strong>Anel tracejado amarelo</strong></td>
+<td>você está numa <strong>rota de emergência</strong> (veja abaixo)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Troca sozinha.</strong> Se o servidor fica <strong>8 segundos sem responder</strong>, o sistema
+confere o outro. Se o outro estiver bom, <strong>troca sozinho</strong> e avisa
+<em>"Agora em ia2"</em>. A tela que estava carregando é refeita lá, sem você fazer
+nada. Quando o servidor de origem volta a ficar bom (cerca de 10 minutos
+seguidos), o sistema <strong>retorna a ele sozinho</strong>.</p>
+<p><strong>Trocar você mesmo.</strong> Clique no círculo. Abre a janela <strong>Servidor</strong>:</p>
+<ol>
+<li>O sistema <strong>confere o outro servidor</strong> e mostra quanto cada um demorou, por
+   exemplo <em>"ia2 respondeu em 180 ms (ia: sem resposta)"</em>.</li>
+<li>Se o outro está bom, aparece o botão <strong>Trocar</strong>. Clique: o próximo passo já
+   vai para lá, <strong>sem sair da tela</strong> e sem novo login.</li>
+<li>Para desfazer, clique de novo no círculo e use <strong>Voltar para ia</strong>. A troca
+   feita por você não volta sozinha.</li>
+</ol>
+<p>Se o outro servidor também não está bom, a janela diz o motivo com um código,
+por exemplo <em>"ia2 não respondeu (PWA-SRV-001)"</em>, e só oferece <strong>Fechar</strong>: nada
+muda, você segue onde estava.</p>
+<p><strong>Outras rotas (emergência).</strong> Abaixo, a janela lista as <strong>rotas de
+emergência</strong>: outro caminho de internet até o mesmo servidor, para quando a
+ligação normal cai. Cada uma é conferida e, se responder, ganha o botão
+<strong>Usar</strong>. É só para quando <strong>os dois servidores</strong> não respondem pelo caminho
+normal. Assim que um deles volta, o sistema sai da emergência sozinho. Se nem a
+página abre, entre pelos endereços de emergência dos <strong>Links de acesso</strong>.</p>
+<p><strong>Aviso "Conferir o outro servidor".</strong> Quando uma tela falha por conexão, pode
+aparecer embaixo <em>"ia não respondeu (PWA-NET-001)"</em> com o botão <strong>Conferir o
+outro servidor</strong>. Ele abre a mesma janela <strong>Servidor</strong>.</p>
+<blockquote class="aviso">
+<p><strong>A troca não repete gravação.</strong> O que estava <strong>carregando</strong> é refeito no outro
+servidor; um <strong>Salvar</strong>, não, para não gravar duas vezes. Se um Salvar falhou na
+hora da queda, confira se o registro ficou gravado e, se não ficou, salve de
+novo. Se o aviso disser <em>"gravação em curso em ia: aguarde"</em>, espere ela
+terminar.</p>
+</blockquote>
+<p>Ao <strong>sair</strong> do sistema, a escolha é esquecida: o próximo login começa no
+servidor do endereço.</p>
 <h3 id="diga-onde-voce-esta-localizacao">Diga onde você está (localização)</h3>
 <p>Logo depois de entrar, clique no <strong>alfinete</strong>, no topo. Enquanto você não
 escolher, ele fica <strong>destacado</strong>.</p>
@@ -668,8 +739,20 @@ botão <strong>vermelho</strong> na ficha.</p>
 <td>escolha a sua <strong>localização</strong> no alfinete do topo</td>
 </tr>
 <tr>
-<td>"Erro de rede" ou tela que não carrega</td>
-<td>espere uns segundos: o sistema troca de servidor sozinho. Se continuar, avise com o <strong>código</strong> que aparecer</td>
+<td>ia não respondeu <strong>(PWA-NET-001)</strong></td>
+<td>a conexão caiu: espere uns segundos (o sistema troca sozinho) ou clique em <strong>Conferir o outro servidor</strong> (seção 1)</td>
+</tr>
+<tr>
+<td>ia2 não respondeu <strong>(PWA-SRV-001)</strong></td>
+<td>o outro servidor também não respondeu: tente de novo em instantes; se persistir, use as rotas de emergência</td>
+</tr>
+<tr>
+<td>ia2 está sem banco <strong>(PWA-SRV-002)</strong></td>
+<td>o outro servidor está sem os dados no momento: fique onde está</td>
+</tr>
+<tr>
+<td>ia2 não aceitou seu login <strong>(PWA-SRV-003)</strong></td>
+<td>saia e entre de novo, depois confira outra vez</td>
 </tr>
 </tbody>
 </table>
