@@ -49,11 +49,3 @@ O resultado é um caixa que fecha sempre, com histórico completo para a auditor
 ## Vários caixas, um por operador
 
 Cada operador abre o seu caixa, recebe nele e o fecha no fim do turno. Os ajustes de títulos aparecem num bloco próprio do fechamento, separados da conta da gaveta, e o relatório do caixa e o relatório do dia saem em PDF.
-
-## Passo a passo no manual
-
-O manual do sistema descreve cada tela, com os botões e as mensagens:
-
-- [Orçamentos](https://ia.clinica1.com.br/docs/manual/orcamentos.html) — aprovar, condições, receber, ajustar, devolver e cancelar.
-- [Caixa](https://ia.clinica1.com.br/docs/manual/caixa-recebimentos-particulares.html) — recebimentos, estorno, fechamento e reabertura.
-- [Manual completo](https://ia.clinica1.com.br/docs/manual/).

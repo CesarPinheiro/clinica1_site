@@ -117,9 +117,3 @@ Gerencie com precisão os itens emprestados e consumidos. Monitore os custos de 
 ## Contas a pagar
 
 Contas a pagar integradas ao caixa, com baixa total ou parcial do saldo devedor.
-
-## Manual do sistema
-
-Cada tela do Clinica1 tem o seu passo a passo no manual on-line, com as imagens das telas e uma página por assunto — do agendamento ao orçamento, do caixa ao faturamento. É o mesmo manual que a equipe abre pela Ajuda, dentro do sistema, sempre na versão em uso.
-
-[Abra o manual do sistema]({{< param manual >}})

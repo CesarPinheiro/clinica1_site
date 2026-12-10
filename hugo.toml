@@ -14,8 +14,6 @@ disableKinds = ["taxonomy", "term", "rss"]
   whatsapp_comercial_exibe = "+55 (31) 99787-1392"
   whatsapp_demo = "553190895376"
   email = "contato@clinica1.com.br"
-  # Manual do sistema (c1docs): público, uma página por assunto, sempre na versão em produção.
-  manual = "https://ia.clinica1.com.br/docs/manual/"
 
 # A ordem do menu de recursos é a do site antigo (Google Sites), que é a ordem em que
 # o Clinica1 se apresenta: IA primeiro, gestão depois.
