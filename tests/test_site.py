@@ -48,9 +48,21 @@ def build():
     return _build
 
 
+# Guias de uso do sistema (static/guias/): documento avulso gerado no c1pwa
+# (docs/manual/build.py --embutir), com CSS e imagens embutidos. Não é página do
+# site: não leva o script do tema nem o layout, e as imagens são data: URI. As
+# regras dele são as de test_guias_avulsos.
+GUIAS = "guias"
+
+
 def paginas():
     build()
-    return sorted(PUBLIC.rglob("*.html"))
+    return sorted(p for p in PUBLIC.rglob("*.html") if p.relative_to(PUBLIC).parts[0] != GUIAS)
+
+
+def guias():
+    build()
+    return sorted((PUBLIC / GUIAS).rglob("*.html"))
 
 
 def redirects():
@@ -190,6 +202,23 @@ class TestSite(unittest.TestCase):
         # O Hugo dá à 404 o título "404 Page not found" se o layout não disser outro.
         for pg in paginas():
             self.assertNotRegex(pg.read_text(), r"Page not found|Read more", pg.relative_to(PUBLIC))
+
+    def test_guias_avulsos(self):
+        # Arquivo único, legível offline: sem script, sem pedido a terceiros, imagem
+        # só embutida; e as regras de texto do site (português, sem emoji, sem "bot").
+        emoji = re.compile("[\U0001F300-\U0001FAFF☀-➿⭐⭕️]")
+        gs = guias()
+        self.assertTrue(gs)
+        for pg in gs:
+            t = pg.read_text()
+            nome = pg.relative_to(PUBLIC)
+            self.assertRegex(t, r'<html lang="?pt-BR"?', nome)
+            self.assertNotIn("<script", t, nome)
+            self.assertIsNone(re.search(r'\b(?:src|href)="https?://', t), nome)
+            self.assertIsNone(re.search(r'<img\b(?![^>]*src="data:image/)', t), nome)
+            self.assertIsNone(emoji.search(t), nome)
+            texto = re.sub(r"<[^>]+>", " ", t)
+            self.assertIsNone(re.search(r"\bbot\b", texto, re.I), nome)
 
 
 if __name__ == "__main__":
