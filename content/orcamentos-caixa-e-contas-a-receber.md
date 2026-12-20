@@ -19,7 +19,7 @@ Tratamentos particulares raramente se pagam de uma vez: há entrada, parcelas no
 
 ## Do orçamento aprovado às parcelas
 
-O orçamento nasce como **proposta**. Ao ser **aprovado**, vira um título a receber pelo valor cheio, e o sistema já oferece definir as **condições de pagamento**: o desconto e como o restante será pago. Cada **forma de pagamento** tem as suas parcelas, com valor e vencimento; o sistema só grava quando a soma fecha com o saldo.
+O orçamento nasce como **proposta**, já com a mensagem padrão da clínica nas observações, se houver uma. Ao ser **aprovado**, vira um título a receber pelo valor cheio, e o sistema já oferece definir as **condições de pagamento**: o desconto e como o restante será pago. Cada **forma de pagamento** tem as suas parcelas, com valor e vencimento; o sistema só grava quando a soma fecha com o saldo.
 
 Exemplo: total de R$ 20.000 com R$ 1.000 de desconto, R$ 9.500 no PIX em duas datas, R$ 7.500 no cartão e R$ 2.000 em dinheiro.
 
