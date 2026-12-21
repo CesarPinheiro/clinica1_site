@@ -5,7 +5,7 @@ description: "Como o site clinica1.com.br e o sistema Clinica1 tratam dados pess
 sem_cta: true
 ---
 
-**Última revisão: 18 de outubro de 2026.**
+**Última revisão: 21 de dezembro de 2026.**
 
 Esta página explica quais dados pessoais passam pelo site clinica1.com.br e pelo sistema Clinica1, para onde vão e como exercer os seus direitos, nos termos da Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).
 
@@ -43,10 +43,29 @@ Alguns recursos dependem de terceiros. Cada um recebe apenas o necessário para 
 | **Amazon SES** | Envio de e-mails | O endereço de e-mail do destinatário e o conteúdo da mensagem |
 | **OpenTimestamps** | Registro de prova de existência de documentos | Apenas o resumo criptográfico (hash) do documento — nenhum dado legível |
 | **ViaCEP** | Preenchimento de endereço | Apenas o CEP digitado |
+| **Google** (Google Meet) | Teleconsulta, quando o profissional conecta a própria conta Google | O pedido de criação de uma sala de vídeo em nome do profissional — nenhum dado do paciente. O áudio e o vídeo da consulta passam pelo Google Meet, não pelo Clinica1 |
+| **MiroTalk** | Teleconsulta pela sala de vídeo automática | Um nome de sala sorteado, sem dado do paciente. O áudio e o vídeo vão, em regra, direto de um aparelho ao outro; o serviço vê os endereços IP para fazer a ligação e, quando a rede não permite a ligação direta, retransmite o tráfego cifrado |
 | **gov.br** | Login do profissional para obter números do SNCR | O login é feito pelo profissional diretamente no gov.br; o Clinica1 não vê nem guarda a senha |
 | **Anvisa** (SNCR) | Numeração das receitas especiais e de antimicrobianos (RDC 1.000/2025) | Conselho, UF e número de registro do prescritor, e o CNPJ da plataforma — nenhum dado de paciente |
 
 Alguns desses serviços ficam fora do Brasil. Essa transferência internacional se apoia nas hipóteses do art. 33 da LGPD, e a clínica pode desativar os recursos que dependem de cada um. Os demais serviços — banco de dados, geração de PDFs, assinatura digital — rodam em servidores operados pelo próprio Clinica1.
+
+## Teleconsulta
+
+A consulta por vídeo acontece em um serviço externo de videoconferência — o Clinica1 **não grava, não armazena e não transmite** o áudio nem o vídeo. O que fica no sistema é o registro do atendimento: o consentimento do paciente, a data e a hora, o local informado e o que o profissional escrever no prontuário. O paciente só recebe o endereço da sala depois de consentir.
+
+## Conta Google do profissional (Google Meet)
+
+O profissional pode conectar a própria conta Google para que cada teleconsulta ganhe uma sala nova do Google Meet. Nessa conexão, o Clinica1:
+
+- **pede duas permissões**: ver o endereço de e-mail da conta, para mostrar no cadastro qual conta está conectada, e criar salas do Google Meet (`meetings.space.created`), que só dá acesso às salas criadas pelo próprio Clinica1;
+- **usa o acesso só para criar a sala** de cada teleconsulta agendada. Não lê agenda, e-mails, contatos, arquivos nem gravações, e não acessa salas criadas fora do sistema;
+- **guarda** o e-mail da conta e a chave de acesso emitida pelo Google, esta cifrada, nos servidores do próprio Clinica1, enquanto a conexão existir;
+- **não compartilha, não vende e não transfere** esses dados a terceiros, não os usa para publicidade nem para treinar modelos de inteligência artificial, e ninguém da equipe os lê, salvo para segurança, obrigação legal ou com autorização do profissional.
+
+O uso que o Clinica1 faz das informações recebidas das APIs do Google segue a [Política de Dados do Usuário dos Serviços de API do Google](https://developers.google.com/terms/api-services-user-data-policy), inclusive os requisitos de Uso Limitado.
+
+Para desfazer, o profissional usa **Desconectar Google Meet** no cadastro — a chave é apagada e o acesso é revogado no Google — ou remove o Clinica1 em [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
 ## Base legal
 

@@ -61,7 +61,8 @@ python3 -m unittest discover -s tests -t .              # sobre o public/
 
 `content/privacidade.md`, caminho `/privacidade/` (**não mudar**: pode estar cadastrado na
 Meta). Controlador: Cesar Bremer Pinheiro. A lista de terceiros (Meta, DeepSeek, voz do
-navegador, Amazon SES, OpenTimestamps, ViaCEP) foi lida do código do c1api/c1pwa em
+navegador, Amazon SES, OpenTimestamps, ViaCEP; Google Meet e MiroTalk desde 21/12/2026,
+com a seção da conta Google que a verificação do OAuth exige — Uso Limitado) foi lida do código do c1api/c1pwa em
 29/09/2026 — **serviço externo novo no sistema pede linha nova na tabela e data de revisão nova**.
 
 ## HTML de embed antigos (raiz do repo)
