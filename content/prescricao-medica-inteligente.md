@@ -16,6 +16,7 @@ Cada profissional constrói, naturalmente, o seu acervo de prescrições. Uma po
 
 - **Suas memórias, do seu jeito.** Cada profissional tem as próprias memórias, sem misturar com as dos colegas. Quando for útil, é possível consultar todas as memórias da clínica.
 - **Inclua direto da memória.** Ao adicionar um medicamento, escolha entre buscar no catálogo ou na base de memórias: selecione o medicamento e veja na hora as posologias que você já validou.
+- **Outra dose, sem redigitar.** Duplique uma memória, sua ou de um colega, e ajuste só o que muda.
 - **Sem duplicar sem querer.** Ao memorizar, o sistema mostra o que já existe e avisa se já há uma prescrição igual, pedindo confirmação.
 - **Controle total.** Consulte, edite, exclua e recupere memórias — tudo registrado em auditoria.
 
@@ -23,6 +24,8 @@ Cada profissional constrói, naturalmente, o seu acervo de prescrições. Uma po
 
 - **Receituários automáticos por tipo.** O sistema identifica e separa comum, controle especial e antimicrobiano; cada tipo gera o seu próprio documento, no modelo correto.
 - **Uma receita por medicamento (opcional).** Precisa de receitas individuais? Um clique e cada medicamento sai em sua própria via.
+- **Marca ou princípio ativo em destaque.** O profissional escolhe, por medicamento, qual dos dois sai em negrito na receita, e pode guardar a escolha como padrão.
+- **Nada falta na hora de gerar.** Se o paciente está sem endereço, ou sem CPF numa receita controlada, o sistema pede o dado ali mesmo, busca o endereço pelo CEP e atualiza o cadastro.
 - **Assinatura digital com validade legal.** Documentos assinados no padrão ICP-Brasil (PAdES), com carimbo visual de documento assinado digitalmente e QR Code de verificação: a autenticidade pode ser comprovada por qualquer pessoa.
 - **Envio ao paciente em um clique.** Entregue as prescrições por e-mail e/ou WhatsApp, com registro de todos os envios para conferência posterior.
 

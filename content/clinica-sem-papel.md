@@ -19,11 +19,11 @@ Centralize o histórico médico dos pacientes em uma plataforma segura e atualiz
 
 ## Facilidade de uso
 
-Navegação intuitiva, com as funcionalidades principais sempre acessíveis. Fotos e alertas visuais no prontuário e na agenda facilitam o reconhecimento rápido dos pacientes e das suas particularidades.
+Navegação intuitiva, com as funcionalidades principais sempre acessíveis. Fotos e alertas visuais no prontuário e na agenda facilitam o reconhecimento rápido dos pacientes e das suas particularidades. No computador, a foto do paciente acompanha os formulários clínicos, no topo da tela.
 
 ## Formulários dinâmicos e configuráveis
 
-Use formulários configuráveis ou anotações livres para registrar anamneses, evoluções e laudos. Emita atestados e pedidos de exames pelo sistema, com assinatura digital.
+Use formulários configuráveis ou anotações livres para registrar anamneses, evoluções e laudos. Emita atestados e pedidos de exames pelo sistema, com assinatura digital. Os **laudos** têm formulário próprio no prontuário, com impressão em PDF.
 
 Os formulários podem ser escolhidos livremente ou organizados em grupos predefinidos, como:
 
@@ -34,6 +34,8 @@ Os formulários podem ser escolhidos livremente ou organizados em grupos predefi
 - outros.
 
 Vários formulários são impressos com um só comando, conforme o procedimento: uma cirurgia pode pedir quatro formulários, outra um conjunto diferente. Isso dá agilidade e reduz erros operacionais.
+
+Quando um termo ou outro pré-impresso precisa sair em papel, a imagem da assinatura do profissional pode ser impressa na via sem assinatura digital. Só o próprio profissional ou o administrador da clínica cadastra essa imagem.
 
 ## Arquivos médicos e imagens em um só lugar
 
@@ -68,3 +70,5 @@ Módulo especializado para oftalmologia, com controle de lentes de contato, anam
 ## Segurança e integridade dos dados
 
 As informações clínicas são protegidas com altos padrões de segurança, e cada inserção fica registrada, mantendo um histórico completo e rastreável.
+
+Enquanto alguém edita a ficha do paciente ou um formulário clínico, ele fica reservado para essa pessoa: ninguém grava por cima do trabalho do outro.

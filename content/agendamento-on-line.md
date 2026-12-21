@@ -51,6 +51,10 @@ Agenda diária, semanal e mensal, com visão gráfica de até quatro meses à fr
 
 Filtre por médico, especialidade, sala ou convênio para ver agendas específicas.
 
+### Busca de agendamentos
+
+O paciente ligou e não lembra o dia? Procure por nome, CPF ou prontuário em todas as datas e agendas, inclusive entre os agendamentos apagados.
+
 ### Vários profissionais
 
 Coordene as agendas de diferentes profissionais e unidades, com suporte a teleconsulta e acesso por celular.
