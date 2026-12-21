@@ -72,6 +72,19 @@ Ela está integrada ao atendente virtual por IA, e tudo é on-line: o que se atu
 
 [Saiba mais sobre a agenda](/agendamento-on-line/)
 
+## Contingência: a clínica atende mesmo sem internet
+
+Quando a internet ou o servidor caem, a recepção não precisa parar. O app de contingência mantém, nos computadores autorizados da clínica, uma cópia cifrada da agenda e dos prontuários, atualizada sozinha a cada 2 minutos.
+
+- Sem internet, a recepção consulta a agenda do dia e a ficha do paciente nas mesmas telas do sistema.
+- A agenda continua funcionando: dá para agendar, alterar, excluir e recuperar horários. Quando a conexão volta, tudo segue sozinho para o sistema, e o que não puder ser aplicado (um horário que já foi ocupado, por exemplo) fica marcado para a recepção conferir.
+- A cópia só abre com a senha do usuário e a senha da empresa. Cada computador é autorizado pelo administrador e pode ser revogado a qualquer momento; revogado, a cópia dele é apagada.
+- Se ficar 15 dias sem contato com o servidor, a cópia se tranca.
+
+Disponível para computadores Mac. O instalador é enviado pelo suporte: [fale conosco](/contato/).
+
+[Veja como funciona a contingência no manual](https://ia.clinica1.com.br/docs/manual/contingencia.html)
+
 ## Faturamento eficiente
 
 Potencialize o faturamento da sua clínica: emita guias com facilidade, automatize os arquivos XML e a conexão com os convênios. Reduza erros e acelere o ciclo de faturamento.
