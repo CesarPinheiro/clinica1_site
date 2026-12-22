@@ -43,26 +43,30 @@ disableKinds = ["taxonomy", "term", "rss"]
     pageRef = "/agendamento-on-line"
     weight = 6
   [[menus.recursos]]
+    name = "Teleconsulta"
+    pageRef = "/teleconsulta"
+    weight = 7
+  [[menus.recursos]]
     name = "Faturamento eficiente"
     pageRef = "/faturamento-eficiente"
-    weight = 7
+    weight = 8
   [[menus.recursos]]
     name = "Orçamentos e contas a receber"
     pageRef = "/orcamentos-caixa-e-contas-a-receber"
-    weight = 8
+    weight = 9
   [[menus.recursos]]
     name = "Facilidade de uso"
     pageRef = "/facilidade-de-uso"
-    weight = 9
+    weight = 10
   [[menus.recursos]]
     name = "Celular e tablet"
     pageRef = "/celular-e-tablet"
-    weight = 10
+    weight = 11
   [[menus.recursos]]
     name = "Imagens e documentos"
     pageRef = "/imagens-e-documentos"
-    weight = 11
+    weight = 12
   [[menus.recursos]]
     name = "Estoque hospitalar"
     pageRef = "/estoque-hospitalar"
-    weight = 12
+    weight = 13

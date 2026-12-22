@@ -13,6 +13,19 @@ Podemos gravar e passar para texto toda a sua conversa e, ao final, nosso sistem
 
 A qualquer hora do dia ou da noite, nosso atendente virtual por IA emula um atendimento humanizado pelo WhatsApp e está disponível para agendamento, cancelamento e reagendamento, informações sobre os profissionais, especialidades atendidas e muito mais.
 
+## Teleconsulta pelo Google Meet, integrada ao sistema
+
+Atenda por vídeo sem sair da rotina da clínica. A teleconsulta é agendada na mesma agenda, o paciente recebe o link pelo WhatsApp ou por e-mail e a chamada acontece no Google Meet, com uma sala nova para cada agendamento.
+
+- Google Meet integrado: o profissional conecta a conta uma vez e abre a sala com um clique na agenda.
+- Consentimento do paciente antes da consulta, com cópia no prontuário.
+- Receitas e atestados com a menção de telemedicina e assinatura digital ICP-Brasil.
+- Sem gravação de voz ou vídeo.
+
+Tudo em conformidade com a Resolução CFM nº 2.314/2022.
+
+[Conheça a teleconsulta e os itens de conformidade](/teleconsulta/)
+
 ## No celular e no tablet, iOS e Android
 
 O Clinica1 funciona no iPhone, no iPad e nos smartphones e tablets Android, direto do navegador, sem instalar nada da loja. Agenda, busca e cadastro de pacientes, anamnese por voz, prescrições, formulários clínicos, fotos pela câmera e pré-impressos, com os mesmos dados do computador.
